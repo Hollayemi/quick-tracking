@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# TypeScript output
+dist/
+
+# Environment variables
+.env
+
+# Google credentials
+credentials.json
+google-services.json
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
